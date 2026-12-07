@@ -7,6 +7,7 @@ Solo dev studio building with Grok.
 - 📖 **Grok Bot Made Simple** (forthcoming book by Nicky Testaforte): [book links and featured builders](https://testaforte.dev/booklinks/)
 - 🤖 **Free Grok Bots** anyone can add, like Game Dev Pro, Senior Benefits Compass, Book Build and Launch, and Make My Bot
 - 🎡 **[Bot Boardwalk](https://botboardwalk.com)**, a directory of Grok Bots from makers in the community
+- 🤝 **[Grok Bot Builders](https://x.com/i/chat/group_join/g2129779888681029902/32wxV61K71)**, an X Chat group for people who build Grok Bots
 - 💡 **[Grok Play](https://testaforte.dev/grok-play/)**, a concept marketplace for apps and games built with Grok
 
 More at [testaforte.dev](https://testaforte.dev) · X: [@testafortedev](https://x.com/testafortedev)
